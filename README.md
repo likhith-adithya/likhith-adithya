@@ -161,10 +161,22 @@ These are learning and exploration targets, not claims of hands-on proficiency.
 
 ---
 
-## 📚 Credentials & Learning
+## 📚 Certifications & Credentials
 
-- [Credly credential portfolio](https://www.credly.com/users/likhithadithya)
-- [Google Skills learning profile](https://www.skills.google/public_profiles/f34847e8-c3db-4453-8ec4-139e26a435d4)
+| Issuer | Credential |
+| --- | --- |
+| ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white) | Claude Certified — Architect Professional |
+| ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white) | Claude Certified — Developer |
+| ![IBM](https://img.shields.io/badge/IBM-054ADA?style=flat-square&logo=ibm&logoColor=white) | IBM Generative AI Engineer Professional Certificate |
+| ![Microsoft](https://img.shields.io/badge/Microsoft-0078D4?style=flat-square) | AI-103 |
+| ![Google](https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white) | Google AI Professional Certificate |
+
+[![Credly](https://img.shields.io/badge/View_Credly_Portfolio-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/likhithadithya)
+[![Google Skills](https://img.shields.io/badge/View_Google_Skills-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.skills.google/public_profiles/f34847e8-c3db-4453-8ec4-139e26a435d4)
+
+### Professional Memberships
+
+![IEEE](https://img.shields.io/badge/IEEE-00629B?style=flat-square&logo=ieee&logoColor=white) IEEE Computer Society · IEEE Computational Intelligence Society
 
 ---
 
