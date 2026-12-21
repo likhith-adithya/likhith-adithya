@@ -20,6 +20,12 @@ Final-year B.Tech Data Science student building AI applications, multi-agent sys
 
 ---
 
+<div align="center">
+
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-7C3AED?style=for-the-badge) ![RAG Systems](https://img.shields.io/badge/RAG%20Systems-0891B2?style=for-the-badge) ![MCP / A2A](https://img.shields.io/badge/MCP%20%2F%20A2A-2563EB?style=for-the-badge) ![Open Source](https://img.shields.io/badge/Open%20Source-DB2777?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
 ## 💡 Engineering Focus
 
 - Agent orchestration, tool calling, MCP and Agent-to-Agent (A2A) interoperability
@@ -38,6 +44,14 @@ Final-year B.Tech Data Science student building AI applications, multi-agent sys
 ---
 
 ## 🚀 Featured Projects
+
+<div align="center">
+
+[![AI CLI PRO](https://github-readme-stats.vercel.app/api/pin/?username=likhith-adithya&repo=AI-CLI-PRO-Public&theme=tokyonight&hide_border=true)](https://github.com/likhith-adithya/AI-CLI-PRO-Public)
+[![NVIDIA Llama RAG](https://github-readme-stats.vercel.app/api/pin/?username=likhith-adithya&repo=Nvidia-Llama-RAG&theme=tokyonight&hide_border=true)](https://github.com/likhith-adithya/Nvidia-Llama-RAG)
+[![GitHub Debug AI Agent](https://github-readme-stats.vercel.app/api/pin/?username=likhith-adithya&repo=GITHUB-DEBUG-AI-AGENT&theme=tokyonight&hide_border=true)](https://github.com/likhith-adithya/GITHUB-DEBUG-AI-AGENT)
+
+</div>
 
 ### [AI CLI PRO](https://github.com/likhith-adithya/AI-CLI-PRO-Public)
 A unified VS Code launcher for terminal AI agents, including Gemini CLI, Claude Code and Copilot CLI. Distributed through VS Code Marketplace and Open VSX.
@@ -94,6 +108,13 @@ Selected merged upstream pull requests:
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white) ![NVIDIA NIM](https://img.shields.io/badge/NVIDIA%20NIM-76B900?style=flat-square&logo=nvidia&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-D97706?style=flat-square&logo=huggingface&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8B5CF6?style=flat-square) ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat-square&logo=gradio&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
+### 🗄️ Databases & Retrieval Infrastructure
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-F97316?style=for-the-badge) ![Pinecone](https://img.shields.io/badge/Pinecone-0F172A?style=for-the-badge&logo=pinecone&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-0891B2?style=for-the-badge)
+
+**Relational databases:** PostgreSQL, SQL queries, schema design and persistence.  
+**Vector retrieval:** ChromaDB, Pinecone and FAISS (vector similarity search library).
+
 ### Cloud & DevOps
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
@@ -123,6 +144,9 @@ Additional tools: Apache Spark, Prophet, SerpAPI, Gradio, Streamlit, Hugging Fac
 ## 📊 GitHub Activity
 
 <div align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=likhith-adithya&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhith-adithya&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Repository language statistics" />
+  <br />
   <img width="95%" src="https://ghchart.rshah.org/7C3AED/likhith-adithya" alt="GitHub contribution graph" />
   <br />
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=likhith-adithya&amp;theme=github-compact&amp;hide_border=true" alt="GitHub activity over time" />
