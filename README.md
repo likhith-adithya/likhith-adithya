@@ -8,7 +8,7 @@
 
 </div>
 
-Final-year B.Tech Data Science student building AI applications, multi-agent systems, retrieval pipelines and developer tools.
+
 
 <div align="center">
 
