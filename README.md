@@ -183,7 +183,7 @@ These are learning and exploration targets, not claims of hands-on proficiency.
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=likhith-adithya&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=likhith-adithya&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true" alt="GitHub statistics" />
   <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhith-adithya&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Repository language statistics" />
   <br />
   <img width="95%" src="https://ghchart.rshah.org/7C3AED/likhith-adithya" alt="GitHub contribution graph" />
